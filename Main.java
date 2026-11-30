@@ -1,14 +1,17 @@
-import java.util.ArrayList;
+import java.util.*;
 
 public class Main{
     public static void main(String args[]){
         ArrayList<Student> students = new ArrayList<>();
-        Student s1 = new Student(101,"Poojana","CSE","poojana@gmail.com",90);
-        Student s2 = new Student(102,"Arun","ECE","arun@gmail.com",85);
-        Student s3 = new Student(103,"Priya","IT","priya@gmail.com",95);
+        Scanner sc = new Scanner(System.in);
+        int id=sc.nextInt();
+        sc.nextLine();
+        String name=sc.nextLine();
+        String email=sc.nextLine();
+        String department=sc.nextLine();
+        double marks=sc.nextDouble();
+        Student s1 = new Student(id,name,email,department,marks);
         students.add(s1);
-        students.add(s2);
-        students.add(s3);
         for(Student student : students){
             System.out.println("Id: " + student.getId());
             System.out.println("Name: " + student.getName());
