@@ -8,6 +8,7 @@ public class Main{
 
         boolean running = true;
         while(running){
+            System.out.println();
             System.out.println("Student Management System");
             System.out.println("1. Add Student");
             System.out.println("2. View All Student");
@@ -16,6 +17,11 @@ public class Main{
             System.out.println("5. Delete Student");
             System.out.println("6. Exit");
             System.out.print("Enter your choice: ");
+            if(!sc.hasNextInt()){
+                System.out.println("Invalid Choice");
+                sc.next();
+                continue;
+            }
             int choice = sc.nextInt();
             switch (choice){
                 case 1:
